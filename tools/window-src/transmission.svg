@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3d4b6"/><stop offset="1" stop-color="#c1aa87"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="520" fill="url(#wall)"/>
+  <rect x="0" y="386" width="760" height="134" fill="#9b7f5c"/>
+  <rect x="0" y="386" width="760" height="6" fill="#f1e4c8" opacity="0.65"/>
+  <rect x="46" y="84" width="668" height="264" rx="8" fill="#a98c64"/>
+  <rect x="68" y="104" width="624" height="226" fill="#fbf5e6"/>
+  <rect x="68" y="104" width="624" height="40" fill="#2b6a64"/>
+  <text x="380" y="131" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="19" fill="#f8f1dc">PANTRY · OPEN DAILY</text>
+  <rect x="96" y="214" width="120" height="94" rx="7" fill="#b34f3d"/>
+  <text x="156" y="248" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="12" fill="#ffeedd">ORIGIN COFFEE</text>
+  <text x="156" y="266" text-anchor="middle" font-family="DejaVu Sans" font-size="10" fill="#ffd9c2">single farm · 250 g</text>
+  <text x="156" y="288" text-anchor="middle" font-family="DejaVu Sans" font-size="10" fill="#ffd9c2">grind 02 · 12</text>
+  <rect x="236" y="202" width="118" height="106" rx="7" fill="#3e7f5c"/>
+  <text x="295" y="242" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="12" fill="#eef8e8">LOOSE LEAF</text>
+  <text x="295" y="260" text-anchor="middle" font-family="DejaVu Sans" font-size="10" fill="#eef8e8">jasmine · 50 g</text>
+  <text x="295" y="282" text-anchor="middle" font-family="DejaVu Sans" font-size="10" fill="#cde6cc">lot 7 · early pick</text>
+  <rect x="374" y="224" width="104" height="84" rx="6" fill="#d9a13c"/>
+  <text x="426" y="258" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="12" fill="#3b270b">OLIVE OIL</text>
+  <text x="426" y="276" text-anchor="middle" font-family="DejaVu Sans" font-size="10" fill="#3b270b">cold press · 500 ml</text>
+  <text x="426" y="296" text-anchor="middle" font-family="DejaVu Sans" font-size="10" fill="#5a3b10">estate 04 · 09</text>
+  <rect x="498" y="206" width="164" height="102" rx="8" fill="#dad3c5" stroke="#9c9383" stroke-width="2"/>
+  <text x="580" y="240" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="12" fill="#34322e">HAND SOAP</text>
+  <text x="580" y="258" text-anchor="middle" font-family="DejaVu Sans" font-size="10" fill="#34322e">cedar · rosemary</text>
+  <text x="580" y="280" text-anchor="middle" font-family="DejaVu Sans" font-size="10" fill="#5d574b">small batch 06 · 90 g</text>
+  <text x="380" y="358" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="bold" fill="#6f552f">PANTRY GOODS · GRIND TO ORDER · PRODUCTS FOR THE TABLE</text>
+  <rect x="0" y="392" width="760" height="10" fill="#7d6347"/>
+  <text x="380" y="458" text-anchor="middle" font-family="DejaVu Sans" font-size="12" fill="#e8d9b9" opacity="0.5">THE PANTRY · 12 MARKET ROW</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+  <rect width="760" height="520" fill="#070911"/>
+  <rect x="0" y="330" width="760" height="190" fill="#101521"/>
+  <circle cx="120" cy="86" r="26" fill="#ffd27a" opacity="0.20"/>
+  <circle cx="120" cy="86" r="13" fill="#ffe3a8" opacity="0.34"/>
+  <circle cx="676" cy="122" r="31" fill="#ff9d73" opacity="0.16"/>
+  <circle cx="676" cy="122" r="15" fill="#ffbd96" opacity="0.26"/>
+  <circle cx="568" cy="290" r="20" fill="#8ee4ff" opacity="0.16"/>
+  <circle cx="232" cy="318" r="24" fill="#ff8fbd" opacity="0.13"/>
+  <circle cx="58" cy="250" r="9" fill="#fff2c8" opacity="0.30"/>
+  <circle cx="712" cy="346" r="11" fill="#a8f0ff" opacity="0.22"/>
+  <rect x="300" y="70" width="40" height="390" fill="#1a2131"/>
+  <rect x="430" y="70" width="7" height="390" fill="#242d40"/>
+  <g transform="matrix(-1 0 0 1 760 0)">
+    <rect x="300" y="150" width="172" height="70" rx="5" fill="#ff5d72" opacity="0.86"/>
+    <rect x="306" y="156" width="160" height="58" rx="3" fill="#1b0c10" opacity="0.9"/>
+    <text x="386" y="195" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="26" fill="#ffd2d7">CAFE</text>
+    <rect x="300" y="237" width="210" height="42" rx="4" fill="#ffb24a" opacity="0.72"/>
+    <text x="405" y="266" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="19" fill="#2a1408">OPEN LATE</text>
+    <rect x="300" y="300" width="248" height="36" rx="4" fill="#79e6d0" opacity="0.55"/>
+    <text x="424" y="325" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15" fill="#07221f">STREET KITCHEN 24H</text>
+  </g>
+  <rect x="0" y="448" width="760" height="4" fill="#343d51" opacity="0.5"/>
+  <text x="68" y="486" font-family="DejaVu Sans" font-size="11" fill="#66728c">PARKING · LEVEL 2</text>
+</svg>

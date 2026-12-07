@@ -1,6 +1,7 @@
 import type { CaptureSet, Composite, Optics, Point } from '../../../shared/lab'
 import { distanceSq } from '../../../shared/math'
-import { addBilinear, writeLinearPixel } from './sample'
+import { linearRgbToLevels } from '../../../shared/color'
+import { addBilinear } from './sample'
 
 export function integrate(set: CaptureSet, optics: Optics, key: string): Composite {
   const { width, height } = set
@@ -25,7 +26,8 @@ export function integrate(set: CaptureSet, optics: Optics, key: string): Composi
     if (energy < 0.005) continue
     const relative = energy / total
     coverage += relative
-    writeLinearPixel(pixels, (y * width + x) * 4, sum[0], sum[1], sum[2], energy, Math.min(255, Math.round(relative * 255)))
+    linearRgbToLevels(sum[0] / energy, sum[1] / energy, sum[2] / energy, pixels, (y * width + x) * 4,
+      Math.min(255, Math.round(relative * 255)))
   }
   return { key, width, height, pixels, sources: rays.length, coverage: coverage / (width * height) }
 }
